@@ -12,20 +12,9 @@ export default withAuth(
     },
     lists,
     session,
-    storage: {
-      images: {
-        kind: 'local',
-        type: 'image',
-        generateUrl: path => `http://localhost:3000/images${path}`,
-        serverRoute: {
-          path: '/images',
-        },
-        storagePath: 'public/images',
-      }
-    },
     server: {
       cors: {
-        origin: ['http://localhost:3001'],
+        origin: [FRONTEND_URL],
         credential: true
       }
     }

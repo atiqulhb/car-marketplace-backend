@@ -62,9 +62,8 @@ export const lists = {
   CarImage: list({
     access: allowAll,
     fields: {
-      image: image({
-        storage: "images",
-      })
+      imageUrl: text(),
+      imagePublicId: text(),
     }
   })
 } satisfies Lists
