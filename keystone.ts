@@ -14,7 +14,7 @@ export default withAuth(
     session,
     server: {
       cors: {
-        origin: [FRONTEND_URL],
+        origin: [env.FRONTEND_URL],
         credential: true
       }
     }

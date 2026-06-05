@@ -65,11 +65,8 @@ model FuelType {
 }
 
 model CarImage {
-  id              String  @id @default(cuid())
-  image_id        String?
-  image_filesize  Int?
-  image_width     Int?
-  image_height    Int?
-  image_extension String?
-  from_Car_images Car[]   @relation("Car_images")
+  id              String @id @default(cuid())
+  imageUrl        String @default("")
+  imagePublicId   String @default("")
+  from_Car_images Car[]  @relation("Car_images")
 }
